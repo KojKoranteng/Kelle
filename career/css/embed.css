@@ -1,0 +1,20 @@
+/* Spacing and phone details for the work path, matching the growth journey. */
+.bd-btns { gap: var(--s4); }
+.top-in { padding-left: max(var(--s4), env(safe-area-inset-left)); padding-right: max(var(--s4), env(safe-area-inset-right)); }
+#backJourney { margin-left: var(--s3); white-space: nowrap; }
+@media (max-width: 560px) { #backJourney { font-size: .95rem; padding-left: 12px; padding-right: 12px; } }
+/* With "Back to my journey" added, let the header wrap on smaller screens instead of spilling sideways */
+@media (max-width: 1100px) {
+  .top-in { flex-wrap: wrap; row-gap: var(--s2); }
+  .top-in .spacer { flex: 1 1 0; }
+}
+@media (max-width: 560px) { .brand .t { display: none; } }
+/* Inside the journey, keeping progress is handled by "Keep it on this device" on the growth map, so the separate Save is not shown */
+.embedded #saveBtn { display: none !important; }
+@media (max-width: 560px) {
+  .embedded .top-in .spacer { display: none; }
+  .embedded .top-in #backJourney { order: 1; margin-left: var(--s2); }
+  .embedded .top-in #levelBtn { order: 2; margin-left: auto; }
+  .embedded .top-in #stoppill { order: 3; }
+  .embedded .top-in #mapBtn { order: 4; margin-left: auto; }
+}

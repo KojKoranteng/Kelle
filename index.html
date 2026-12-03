@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Kelle: a short, guided look at where you are and where you could begin.">
+<title>Kelle: a starting point for you</title>
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/growth.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the main content</a>
+<header class="top" role="banner"><div class="top-in">
+  <div class="brand" id="brand"></div>
+  <ol class="gx-steps" id="steps" aria-label="Your journey, in six parts"></ol>
+  <p class="gx-tleft" id="tleft"></p>
+  <div class="spacer"></div>
+  <button class="btn small" id="pauseBtn" type="button" aria-haspopup="dialog">Pause</button>
+</div></header>
+<main id="main" class="gx" tabindex="-1">
+  <div class="gx-kelle"><span id="kelleHost"></span><div class="bubble"><span id="kline"></span><span id="kghost" aria-hidden="true"></span></div><div id="klive" class="sr-only" role="status" aria-live="polite"></div></div>
+  <div id="app"></div>
+  <p class="note gx-note" id="note">Kelle is a reflection guide, not a therapist or a substitute for one. Nothing here diagnoses anything. Your answers stay in this browser. Nothing is sent anywhere. You can download a summary, or choose to keep your map on this device.</p>
+  <p class="gx-about" id="aboutRow" hidden><button class="gx-link" id="aboutBtn" type="button" aria-haspopup="dialog">About Kelle and your privacy</button></p>
+</main>
+<dialog id="dlg" aria-labelledby="dlgTitle"></dialog>
+<script>window.KC = window.KC || {};</script>
+<script src="js/kelle.js"></script>
+<script src="js/growth.js"></script>
+</body></html>
